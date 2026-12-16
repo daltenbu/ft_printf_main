@@ -17,3 +17,7 @@ cc -Wall -Werror -Wextra main.c libftprintf.a -I. -o tester
 ```bash
 ./tester
 ```
+- to test memory leaks
+```bash
+valgrind --leak-check=full --show-leak-kinds=all ./tester
+```
