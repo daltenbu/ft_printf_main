@@ -1,6 +1,9 @@
 ## Description
 
-This is just a small main for some basic testing of ft_printf. Allows testing of the conversions c, s, p, i, d, u, x, X, and %. The return value and print output of each conversion is compared to the return value and output of the standard printf function. To change test cases simply edit the corresponding variables in the main file. 
+!!ATTENTION!!
+This is just a small main to faciliate some basic functional testing of ft_printf.
+You will have to run additional more in-depth tests to ensure your project passes all requirements.
+Allows testing of the conversions c, s, p, i, d, u, x, X, and %. The return value and print output of each conversion is compared to the return value and output of the standard printf function. To change test cases simply edit the corresponding variables in the main file. 
 
 ## Instructions
 
