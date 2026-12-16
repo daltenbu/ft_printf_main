@@ -11,13 +11,13 @@ make
 ```
 - Compile main with your library file
 ```bash
-cc -Wall -Werror -Wextra main.c libftprintf.a -I. -o tester
+cc -Wall -Werror -Wextra main.c libftprintf.a -I. -o testmain
 ```
 - Run the main
 ```bash
-./tester
+./testmain
 ```
-- to test memory leaks
+- use valgrind to test memory leaks
 ```bash
-valgrind --leak-check=full --show-leak-kinds=all ./tester
+valgrind --leak-check=full --show-leak-kinds=all ./testmain
 ```
