@@ -8,10 +8,12 @@ This is just a small main for some basic testing of ft_printf. Allows testing of
 - Compile your ft_printf using make
 ```bash
 make
+```
 - Compile main with your library file
 ```bash
 cc -Wall -Werror -Wextra main.c libftprintf.a -I. -o tester
+```
 - Run the main
 ```bash
 ./tester
-
+```
